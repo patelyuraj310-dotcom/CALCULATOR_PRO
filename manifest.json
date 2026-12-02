@@ -1,0 +1,24 @@
+{
+  "name": "YURAJ\u2022CALC PRO (11-12 Science)",
+  "short_name": "YURAJ CALC",
+  "description": "11-12 Science Physics, Maths & Chemistry Formula Solver, 2D Grapher & Scientific Calculator - Powered by YURAJ_PATEL",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#050811",
+  "theme_color": "#070c1a",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
